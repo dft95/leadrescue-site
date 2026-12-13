@@ -1,3 +1,9 @@
 body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:720px;margin:2rem auto;padding:0 1rem;line-height:1.6;color:#1a1a1a}
 h1,h2{line-height:1.25}nav a{margin-right:1rem}footer{margin-top:3rem;font-size:.9rem;color:#555}
 .box{background:#f4f6f8;border-radius:8px;padding:1rem;margin:1rem 0}
+.opt-in-form{background:#f4f6f8;border:1px solid #d8dde3;border-radius:8px;padding:1.25rem;margin:1rem 0}
+.opt-in-form>label:not(.consent){display:block;font-weight:600;margin-top:.75rem}
+.opt-in-form>input{box-sizing:border-box;width:100%;padding:.7rem;margin:.25rem 0 .5rem;border:1px solid #8b949e;border-radius:4px;font:inherit}
+.consent{display:flex;align-items:flex-start;gap:.65rem;margin:1rem 0}
+.consent input{width:1.15rem;height:1.15rem;margin-top:.25rem;flex:0 0 auto}
+.opt-in-form button{background:#0969da;color:#fff;border:0;border-radius:6px;padding:.75rem 1rem;font:inherit;font-weight:600;cursor:pointer}
